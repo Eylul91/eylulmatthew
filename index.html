@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<!--
+  =====================================================================
+  WEDDING WEBSITE  -  Matthew & Eylül
+  =====================================================================
+  HOW TO EDIT THIS FILE (beginner friendly)
+  1. Use "Find and Replace" in your editor to swap every placeholder in
+     square brackets, e.g. [VENUE NAME], [STREET ADDRESS], [RSVP DEADLINE].
+     Search for "[" to find any you have missed.
+  2. Search for "EDIT:" to find comments that point at things to change.
+  3. Search for "OPTIONAL:" for parts you can delete if you don't need them.
+  4. Photos are placeholders for now. Drop your own photos into the images
+     folder using the SAME file names (or change the src="..." lines).
+  5. Full instructions are in README.md.
+  =====================================================================
+-->
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- EDIT: Page title and description (shown in search results and browser tabs) -->
+  <title>Matthew &amp; Eylül | Wedding on April 24, 2027</title>
+  <meta name="description" content="Join Matthew and Eylül for their wedding ceremony and celebration on April 24, 2027 in Islington, London. Find the schedule, travel details, accommodation and RSVP here.">
+  <meta name="theme-color" content="#fbf4ea">
+
+  <!-- Keeps the site out of search engines. Delete this line if you WANT Google to list it. -->
+  <meta name="robots" content="noindex, nofollow">
+
+  <!-- Sharing preview (WhatsApp, iMessage, Facebook...).
+       EDIT: og:image and og:url MUST be full web addresses (not relative paths).
+       Replace YOUR-USERNAME and YOUR-REPOSITORY once the site is live. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Matthew &amp; Eylül are getting married">
+  <meta property="og:description" content="April 24, 2027 in Islington, London. Details and RSVP inside.">
+  <meta property="og:url" content="https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/">
+  <meta property="og:image" content="https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/images/og-placeholder.jpg">
+  <meta property="og:image:alt" content="Matthew and Eylül are getting married on the twenty-fourth of April 2027, Islington, London">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Placeholder favicon (replace images/favicon.svg with your own) -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <!-- FONTS: "Jost" (clean geometric sans for headings and text) and "Mrs Saint Delafield" (thin signature
+       script for the red accent words). They load from Google Fonts. If you'd rather not use Google
+       (it receives each visitor's IP address), see README "Fonts" for how to host them yourself.
+       The site still looks fine if they don't load: the fallback fonts in styles.css take over. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;family=Mrs+Saint+Delafield&amp;display=swap">
+
+  <!-- Tells the stylesheet that JavaScript is running (used for the mobile menu and fade-in effects) -->
+  <script>document.documentElement.className += ' js';</script>
+
+  <!-- All paths are RELATIVE so the site works at https://username.github.io/repository/ -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Skip link: first thing a keyboard or screen-reader user reaches -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============================ HEADER / NAV ============================ -->
+  <header class="site-header">
+    <div class="container container--wide header-inner">
+      <a class="brand" href="#home" aria-label="Eylül and Matthew, back to top">
+        <span aria-hidden="true">E+M</span>
+      </a>
+
+      <!-- The toggle button only shows on small screens (see styles.css) -->
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#schedule">Events</a></li>
+          <li><a href="#travel">Travel</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a class="nav-rsvp" href="#rsvp">RSVP</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ================================ HERO ================================
+         Names in bold capitals, a short sentence, the place in thin red script, then the photo on a beige "mat".
+         EDIT: change the sentence and place below. The photo is a placeholder for now. -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 id="hero-title">We’re getting married!</h1>
+        <p class="hero__date"><time datetime="2027-04-24">24 April 2027</time> <span aria-hidden="true">|</span><span class="visually-hidden">,</span> Islington, London</p>
+
+        <!-- EDIT: the message below is yours to reword. -->
+        <div class="hero__message">
+          <p class="hero__lead">Well, we’ve decided to make it official!</p>
+          <p>After countless laughs, a few grand adventures and miles of long distance, we’ve decided that we’d like to keep doing this (in the same postcode) for the rest of our lives.</p>
+          <p>We had some of our early dates together in Islington and it’s a place we both love. So we thought why not celebrate in some of our favourite local spots with some of our favourite people!</p>
+          <p>We can’t wait to share it with you.</p>
+          <p class="script-sign">Love, Matthew &amp; Eylül x</p>
+        </div>
+        <p class="hero__cta"><a class="btn btn--primary" href="https://docs.google.com/forms/d/e/1FAIpQLSew6trzJoXT3pxhdnAVKGNxFd7aBaSq85n8ROa4ngBnqP7Wlw/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">RSVP here<span class="visually-hidden"> (opens the RSVP form in a new tab)</span></a></p>
+
+        <!-- EDIT: replace images/hero.jpg with your photo (landscape, about 1320 x 1020 px, under 300 KB).
+             The beige border (the "mat") is added automatically. -->
+        <figure class="mat mat--hero">
+          <div class="photo photo--hero" data-fallback="Hero photo">
+            <img src="images/hero.jpg" width="1320" height="1020"
+                 alt="Matthew and Eylül smiling with their arms around each other, with a vineyard and a green wine tram behind them"
+                 fetchpriority="high" decoding="async">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========================== EVENTS / SCHEDULE ======================== -->
+    <section id="schedule" class="section section--events" aria-labelledby="schedule-title">
+      <div class="container container--event">
+        <div class="section-head reveal">
+          <h2 id="schedule-title" class="title"><span class="title__main">The Weekend</span></h2>
+        </div>
+
+        <!-- EDIT: each "event" is a photo and a block of text. Change the times, words and photos.
+             The two blocks sit on opposite sides (the second one is flipped by class="event--flip"). -->
+        <!-- EDIT: each "event" is a photo and a block of text. Change the times, words and photos.
+             Blocks alternate sides (class="event--flip" puts the photo on the right). -->
+
+        <p class="day-label reveal">Friday, 23 April</p>
+        <article class="event reveal">
+          <figure class="mat event__photo">
+            <div class="photo photo--event" data-fallback="Optional welcome drinks">
+              <img src="images/event-friday.jpg" width="650" height="1090" loading="lazy" decoding="async"
+                   alt="A man and a woman smiling in a selfie, each holding a glass of beer">
+            </div>
+          </figure>
+          <div class="event__text">
+            <h3>Optional Welcome Drinks</h3>
+            <p class="event__time">7–9pm | A Few Settlers</p>
+            <p class="event__place"><span aria-hidden="true">📍</span> One of our favourite locals — details to follow.</p>
+            <p>If you’re around on Friday evening, we’d love you to join us for a drink before the big day.</p>
+            <p>Completely optional and nothing formal, no expectations — just a chance to catch up, meet a few new faces, and ease into the celebrations.</p>
+          </div>
+        </article>
+
+        <p class="day-label reveal">Saturday, 24 April</p>
+        <article class="event event--flip reveal">
+          <p class="event__script" aria-hidden="true">Ceremony</p>
+          <div class="event__text">
+            <h3>Wedding Ceremony</h3>
+            <p class="event__time">3pm</p>
+            <p class="event__place"><span aria-hidden="true">📍</span> Islington Town Hall</p>
+            <p>Join us at Islington Town Hall as we officially tie the knot. There may be a few happy tears (from Matthew).</p>
+            <p>Please be ready by 2:45pm.</p>
+            <p class="event__links">
+              <a class="btn btn--outline btn--small" href="https://maps.app.goo.gl/mJwFqcJpiVEQvzWG7" target="_blank" rel="noopener noreferrer">Get directions<span class="visually-hidden"> (opens in a new tab)</span></a>
+            </p>
+          </div>
+          <figure class="mat event__photo">
+            <div class="photo photo--event" data-fallback="Islington Town Hall">
+              <img src="images/event-ceremony.jpg" width="650" height="1090" loading="lazy" decoding="async"
+                   alt="Islington Town Hall, a stone building with a flagpole, framed by trees and hanging flower baskets">
+            </div>
+          </figure>
+        </article>
+
+        <article class="event reveal">
+          <figure class="mat event__photo">
+            <div class="photo photo--event" data-fallback="Homeboy">
+              <img src="images/event-drinks.jpg" width="650" height="1090" loading="lazy" decoding="async"
+                   alt="A woman and a man laughing together at an outdoor table, clinking glasses of water and beer with a hand reaching in from the front">
+            </div>
+          </figure>
+          <div class="event__text">
+            <h3>Cocktail Hour</h3>
+            <p class="event__time">4pm</p>
+            <p class="event__place"><span aria-hidden="true">📍</span> Homeboy, Islington</p>
+            <p>We’ll head to Homeboy, one of our favourite neighbourhood spots, to raise a glass or two and start the celebrations.</p>
+            <p class="event__links">
+              <a class="btn btn--outline btn--small" href="https://maps.app.goo.gl/PLh6d2daSigNy3h49" target="_blank" rel="noopener noreferrer">Get directions<span class="visually-hidden"> (opens in a new tab)</span></a>
+            </p>
+          </div>
+        </article>
+
+        <article class="event event--flip reveal">
+          <p class="event__script" aria-hidden="true">Celebration</p>
+          <div class="event__text">
+            <h3>Dinner, Drinks &amp; Questionable Dancing</h3>
+            <p class="event__time">6pm</p>
+            <p class="event__place"><span aria-hidden="true">📍</span> The Duke Organic</p>
+            <p class="hero__lead">The main celebration!</p>
+            <p>We’ll head on to The Duke Organic for an evening of good food, plenty of drinks, great company, and whatever passes for dancing after that.</p>
+            <p>Nothing too formal, just a special evening with some wonderful people.</p>
+            <p class="event__links">
+              <a class="btn btn--outline btn--small" href="https://maps.app.goo.gl/MuvQNMLyCc8sggTGA" target="_blank" rel="noopener noreferrer">Get directions<span class="visually-hidden"> (opens in a new tab)</span></a>
+            </p>
+          </div>
+          <figure class="mat event__photo">
+            <div class="photo photo--event photo--event-2" data-fallback="The Duke Organic">
+              <img src="images/event-dinner.jpg" width="650" height="1170" loading="lazy" decoding="async"
+                   alt="The Duke Organic pub on its Islington street corner, with a dark blue frontage covered in climbing plants">
+            </div>
+          </figure>
+        </article>
+
+        <div class="weekend-close text-center reveal">
+          <p>Here’s to a wonderful weekend and some lovely memories together.</p>
+          <p class="script-sign">All our love, Matthew &amp; Eylül x</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================== TRAVEL ========================== -->
+    <section id="travel" class="section" aria-labelledby="travel-title">
+      <div class="container container--event">
+        <div class="section-head reveal">
+          <h2 id="travel-title" class="title"><span class="title__main">Getting there</span></h2>
+        </div>
+
+        <p class="section-intro text-center reveal">Everything on Saturday is in Islington, so you won’t need to go far. Here’s how to get around.</p>
+
+        <!-- EDIT: check the [bracketed] walking times on a map before sharing. -->
+        <div class="info-grid reveal">
+          <div class="info-item">
+            <h3>By Tube and train</h3>
+            <p>The nearest stations to Islington Town Hall are Angel (Northern line) and Highbury &amp; Islington (Victoria line, Overground and National Rail). Angel is about a [5-minute] walk from the Town Hall. Essex Road station (National Rail) is another option for The Duke Organic.</p>
+          </div>
+          <div class="info-item">
+            <h3>Getting between venues</h3>
+            <p>The three Saturday venues are close together:</p>
+            <ul class="plain-list">
+              <li>Islington Town Hall to Homeboy: [X-minute walk]</li>
+              <li>Homeboy to The Duke Organic: [X-minute walk]</li>
+            </ul>
+            <p>Most of us will be walking it together, but taxis and buses are easy to find if you’d rather not.</p>
+          </div>
+          <div class="info-item">
+            <h3>By bus</h3>
+            <p>Islington is well served by buses along Upper Street and the Essex Road. Check TfL Go or Citymapper for live times.</p>
+          </div>
+          <div class="info-item">
+            <h3>Taxis and rideshare</h3>
+            <p>Black cabs and apps like Uber and Bolt are easy to find in the area. It can get busy late on a Saturday night, so we’d suggest booking your ride home a little ahead of time.</p>
+          </div>
+          <div class="info-item">
+            <h3>Driving and parking</h3>
+            <p>We’d recommend leaving the car at home. Islington has controlled parking zones with restricted street parking, and London’s ULEZ charge may apply to your vehicle. If you do drive, please check parking rules and charges before you travel.</p>
+          </div>
+        </div>
+
+        <h3 class="subhead reveal">Where to stay</h3>
+        <p class="subhead__text reveal">We haven’t set up a room block, so please book your own stay and do it early, as London fills up fast. These areas are all good bases:</p>
+        <div class="info-grid info-grid--two reveal">
+          <div class="info-item">
+            <h3>Angel and Upper Street</h3>
+            <p>The closest and most convenient. A short walk from the Town Hall, with plenty of restaurants, bars and Tube links on your doorstep.</p>
+          </div>
+          <div class="info-item">
+            <h3>Highbury and Canonbury</h3>
+            <p>Quieter and more residential, with leafy streets and a local feel. Highbury &amp; Islington station has fast connections across London.</p>
+          </div>
+          <div class="info-item">
+            <h3>Clerkenwell and King’s Cross</h3>
+            <p>A little further out, but with excellent transport links, especially if you’re arriving by train. A short Tube or taxi ride to the venues.</p>
+          </div>
+          <div class="info-item">
+            <h3>Shoreditch and Old Street</h3>
+            <p>Lively and full of nightlife, if you’d like to make a weekend of it. A short Tube, bus or taxi ride away.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================= FAQ =============================== -->
+    <section id="faq" class="section" aria-labelledby="faq-title">
+      <div class="container container--faq">
+        <div class="section-head text-center reveal">
+          <h2 id="faq-title" class="title"><span class="title__main">A Few Practical Bits</span></h2>
+          <p class="section-intro">Everything else you might want to know.</p>
+        </div>
+
+        <!-- <details> works with keyboard and screen readers without any JavaScript.
+             EDIT: change the answers to suit your day. Delete "open" if you don't want the first one open. -->
+        <div class="faq reveal">
+          <details open>
+            <summary>Do we need to come on Friday?</summary>
+            <p>Not at all! Friday drinks are entirely optional. If you can make it, brilliant. If not, we’ll see you on Saturday.</p>
+          </details>
+          <details>
+            <summary>What should we wear?</summary>
+            <p>Cocktail attire. Come looking fabulous and feeling comfortable!</p>
+          </details>
+          <details>
+            <summary>Will we need to travel between venues?</summary>
+            <p>A little, but we’ve kept everything local. All three Saturday venues are in Islington, so there won’t be any cross-London expeditions.</p>
+          </details>
+          <details>
+            <summary>Can I bring a plus-one?</summary>
+            <p>We’re keeping things intimate, so we’ve only been able to invite the people named on each invitation. We hope you understand.</p>
+          </details>
+          <details>
+            <summary>What about gifts?</summary>
+            <p>Your company is more than enough. We know this will require travel, accommodation and giving up your weekends to spend it with us. Having our favourite people together to celebrate means more to us than anything else.</p>
+            <p>But if you insist! <a href="https://prezola.com/buy/view/349111" target="_blank" rel="noopener noreferrer">Our registry<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+          </details>
+          <details>
+            <summary>Will there be dancing?</summary>
+            <p>Unfortunately for everyone involved, yes. Enthusiasm is encouraged. Talent is entirely optional.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================= RSVP =================================
+         The photo band. The "RSVP here" button opens your Google Form.
+         EDIT: replace images/rsvp-band-placeholder.jpg (wide, about 1600 x 700 px, under 300 KB).
+         A dark layer is added over the photo automatically so the white words stay readable. -->
+    <section id="rsvp" class="rsvp" aria-labelledby="rsvp-title">
+      <div class="rsvp__band">
+        <img class="rsvp__bg" src="images/rsvp-band-placeholder.jpg" width="1600" height="700" alt="" loading="lazy" decoding="async">
+        <div class="rsvp__overlay" aria-hidden="true"></div>
+        <div class="container container--narrow rsvp__content reveal">
+          <h2 id="rsvp-title" class="rsvp__title" lang="fr">Répondez s'il vous plaît</h2>
+          <p class="rsvp__text">Please let us know if you will be able to join us in celebrating our special day. Kindly RSVP by [RSVP DEADLINE].</p>
+          <a class="btn btn--light" href="https://docs.google.com/forms/d/e/1FAIpQLSew6trzJoXT3pxhdnAVKGNxFd7aBaSq85n8ROa4ngBnqP7Wlw/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">RSVP here<span class="visually-hidden"> (opens the RSVP form in a new tab)</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================ CONTACT AND FOOTER ====================== -->
+  <footer id="contact" class="site-footer" aria-labelledby="contact-title">
+    <div class="container container--narrow text-center">
+      <h2 id="contact-title">Get in touch</h2>
+      <p>
+        Questions? Email us at
+        <a href="mailto:[CONTACT EMAIL]">[CONTACT EMAIL]</a>.
+      </p>
+      <p class="footer__closing" aria-hidden="true">We can't wait to celebrate with you.</p>
+      <p class="footer__date">April 24, 2027 &middot; Islington, London</p>
+      <p class="footer__sign">With love, Matthew &amp; Eylül</p>
+      <p class="footer__privacy">
+        Privacy: this website doesn't use cookies, analytics or tracking. Its fonts are loaded from Google Fonts, which can see your IP address. RSVP answers are collected through a Google Form and are used only to organise our wedding.
+      </p>
+      <p><a href="#home">Back to top</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

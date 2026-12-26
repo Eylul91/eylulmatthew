@@ -84,7 +84,7 @@ Editors such as **VS Code** (free) make this easier. The "Live Server" extension
 |---|---|---|
 | `[VENUE NAME]` | the venue's name | venue section, schedule, directions |
 | `[STREET ADDRESS]`, `[POSTCODE]` | the venue's address | Venue |
-| `[RSVP DEADLINE]` | e.g. `1 April 2027` | hero, FAQ, RSVP |
+| `[RSVP DEADLINE]` | already set to January 20, 2027 | RSVP band |
 | `[CONTACT EMAIL]` | (no longer used on the page; the "Get in touch" section was removed) | `script.js` config only |
 | `[ARRIVAL TIME]`, `[EVENING ARRIVAL TIME]` | times | Schedule |
 | `[WHO HAS ACCESS...]`, `[DELETION DATE...]`, `[FORM PROVIDER...]` | your privacy choices | RSVP privacy notice |

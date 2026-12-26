@@ -15,7 +15,7 @@ wedding-website/
     ├── event-ceremony.jpg         ← Islington Town Hall photo
     ├── event-drinks.jpg           ← Saturday drinks photo
     ├── event-dinner.jpg           ← The Duke Organic photo
-    ├── rsvp-band-placeholder.jpg  ← wide photo behind "Répondez s'il vous plaît"
+    ├── rsvp-band.jpg  ← black-and-white photo behind the RSVP button
     └── og-placeholder.jpg         ← preview image when the link is shared on WhatsApp etc.
 ```
 
@@ -85,7 +85,7 @@ Editors such as **VS Code** (free) make this easier. The "Live Server" extension
 | `[VENUE NAME]` | the venue's name | venue section, schedule, directions |
 | `[STREET ADDRESS]`, `[POSTCODE]` | the venue's address | Venue |
 | `[RSVP DEADLINE]` | e.g. `1 April 2027` | hero, FAQ, RSVP |
-| `[CONTACT EMAIL]` | your wedding email address | FAQ, privacy, footer, **also in `script.js`** |
+| `[CONTACT EMAIL]` | (no longer used on the page; the "Get in touch" section was removed) | `script.js` config only |
 | `[ARRIVAL TIME]`, `[EVENING ARRIVAL TIME]` | times | Schedule |
 | `[WHO HAS ACCESS...]`, `[DELETION DATE...]`, `[FORM PROVIDER...]` | your privacy choices | RSVP privacy notice |
 
@@ -94,7 +94,7 @@ Editors such as **VS Code** (free) make this easier. The "Live Server" extension
 Other things to update:
 
 - **Schedule ("The Weekend"):** four photo-and-text blocks: Friday *Optional Welcome Drinks* ("A Few Settlers", 7–9pm, venue to follow), Saturday *Wedding Ceremony* (Islington Town Hall, 3pm), Saturday *Cocktail Hour* (Homeboy, 4pm) and Saturday *Dinner, Drinks & Questionable Dancing* (The Duke Organic, 6pm), followed by your closing message. Edit the words inside each `<article class="event">` in `index.html`. The Homeboy photo (`event-drinks.jpg`) is due to be replaced: use the same file names, or update the `src`.
-- **Links with `https://www.example.com/`**: replace with real venue and registry links.
+- **Links with `https://www.example.com/`**: replace with real venue and honeymoon fund (Revolut) links.
 - **Directions and map links:** each event's "Get directions" button and address link use a Google Maps share link (`https://maps.app.goo.gl/...`). Replace them in `index.html` if a venue changes.
 - **Page title, description and sharing preview** (top of `index.html`): update `<title>`, the description, and the `og:` lines. **`og:url` and `og:image` must be full web addresses** (for example `https://eylul91.github.io/eylulmatthew/images/og-placeholder.jpg`), not relative paths, or sharing previews won't show an image.
 - **Couple names:** "Matthew & Eylül" come from your brief. The small `M+E` monogram in the header is set in `index.html` (search for `brand`).
@@ -151,7 +151,7 @@ All pictures are currently **plain beige placeholders I generated myself** (no c
    | `hero.jpg` (top of page) | landscape, about 1320:1020 | 1320 × 1020 px |
    | `event-friday.jpg`, `event-ceremony.jpg`, `event-drinks.jpg` (Events) | tall portrait | 650 × 1090 px |
    | `event-dinner.jpg` | tall portrait | 650 × 1170 px |
-   | `rsvp-band-placeholder.jpg` | wide | 1600 × 700 px (a dark layer is added so the white words stay readable) |
+   | `rsvp-band.jpg` | wide | 1600 × 700 px (a dark layer is added so the white words stay readable) |
    | `og-placeholder.jpg` (sharing preview) | landscape | 1200 × 630 px |
 
 3. **Compress them.** Aim for **under about 300 KB each**. Use **WebP** or compressed **JPEG** (quality around 75-80). Free tools: <https://squoosh.app> (in your browser) or the Photos/Preview export options on your computer.
@@ -325,7 +325,7 @@ Copy this, tick it off before you send invitations.
 
 **Links**
 - [ ] Every menu link goes to the right section
-- [ ] "Get directions", venue website and registry links all open the right pages
+- [ ] "Get directions", venue website and honeymoon fund links all open the right pages
 - [ ] Email links open an email addressed correctly
 - [ ] No `example.com` links remain (search for `example.com`)
 - [ ] No `[` placeholders remain (search for `[`) and no `REPLACE-WITH-VENUE-ADDRESS`, `YOUR_FORM_ID`, `YOUR-USERNAME` or `YOUR-REPOSITORY`

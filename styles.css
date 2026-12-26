@@ -711,3 +711,5 @@ input[aria-invalid="true"], textarea[aria-invalid="true"] {
 
 .info-grid--two { grid-template-columns: repeat(2, 1fr); max-width: 50rem; margin-inline: auto; }
 @media (max-width: 640px) { .info-grid--two { grid-template-columns: 1fr; } }
+
+.bank-details { margin-top: 0.6rem; font-variant-numeric: tabular-nums; }
